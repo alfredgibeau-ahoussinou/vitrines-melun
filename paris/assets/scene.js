@@ -37,4 +37,11 @@ for(i=0;i<edges.length;i++){var a=pr[edges[i][0]],d=pr[edges[i][1]],dp=(a[2]+d[2
 x.strokeStyle="rgba("+rgb[0]+","+rgb[1]+","+rgb[2]+","+al.toFixed(3)+")";x.lineWidth=(dp<-.1?1.3:.65)*DPR;x.beginPath();x.moveTo(a[0],a[1]);x.lineTo(d[0],d[1]);x.stroke();}
 var g=x.createRadialGradient(cx,cy,0,cx,cy,sc*1.6);g.addColorStop(0,"rgba("+rgb[0]+","+rgb[1]+","+rgb[2]+","+(.14*fade).toFixed(3)+")");g.addColorStop(1,"rgba("+rgb[0]+","+rgb[1]+","+rgb[2]+",0)");
 x.fillStyle=g;x.beginPath();x.arc(cx,cy,sc*1.6,0,6.2832);x.fill();}requestAnimationFrame(frame);
+var demo=document.createElement("button");demo.className="demo";demo.type="button";demo.innerHTML="Maquette fictive <b>∞</b>";
+var panel=document.createElement("div");panel.className="demo-panel";
+panel.innerHTML="<strong>Ceci est une maquette</strong><p>Page de démonstration, créée pour montrer une direction. Les textes, les plats, les prestations et les horaires sont fictifs, rien n'est contractuel.</p><p>Le reste est personnalisable à l'infini <em>∞</em> : couleurs, typographies, textes, photos, animations, 3D, nombre de pages.</p>";
+document.body.appendChild(panel);document.body.appendChild(demo);
+demo.addEventListener("click",function(e){e.stopPropagation();panel.classList.toggle("open")});
+document.addEventListener("click",function(){panel.classList.remove("open")});
+panel.addEventListener("click",function(e){e.stopPropagation()});
 })();
