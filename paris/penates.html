@@ -1,84 +1,71 @@
-<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pénates — Restaurant méditerranéen à Paris</title><meta name="description" content="Pénates, restaurant méditerranéen, 226 Bd Voltaire, 75011 Paris. 4,7 sur 5, 3747 avis Google."><style>:root{--ink:#0b0b0d;--paper:#f4f1ea;--accent:#C4552F;}
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pénates — Cuisine méditerranéenne, Paris 11e</title><style>:root{--ink:#12100e;--paper:#efe9df;--line:rgba(18,16,14,.18);--accent:#8A3B2E}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--paper);color:var(--ink);font-family:-apple-system,"Helvetica Neue",Inter,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-.progress{position:fixed;top:0;left:0;height:2px;background:var(--accent);z-index:60;width:0}
-.cursor{position:fixed;top:0;left:0;width:34px;height:34px;border:1px solid rgba(11,11,13,.35);border-radius:50%;pointer-events:none;z-index:55;transform:translate(-50%,-50%);transition:width .25s,height .25s,background .25s;mix-blend-mode:multiply}
-.cursor.grow{width:76px;height:76px;background:rgba(11,11,13,.06)}
-@media(max-width:900px){.cursor{display:none}}
-.wrap{max-width:1320px;margin:0 auto;padding:0 32px}
-header{position:fixed;top:0;left:0;right:0;z-index:50;backdrop-filter:blur(16px);background:rgba(244,241,234,.7);border-bottom:1px solid rgba(11,11,13,.07)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
-.brand{font-weight:600;letter-spacing:-.02em;font-size:16px}
-nav a{color:var(--ink);text-decoration:none;font-size:13.5px;margin-left:30px;opacity:.62;position:relative}
-nav a::after{content:"";position:absolute;left:0;bottom:-4px;height:1px;width:0;background:var(--ink);transition:width .3s}
-nav a:hover::after{width:100%}
-.hero{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;padding:120px 0 60px}
-.orb{position:absolute;border-radius:50%;filter:blur(46px);opacity:.34;pointer-events:none}
-.orb.a{width:640px;height:640px;right:-160px;top:-40px;background:radial-gradient(circle at 35% 35%,var(--accent),transparent 68%);animation:drift 18s ease-in-out infinite}
-.orb.b{width:420px;height:420px;left:-140px;bottom:-120px;background:radial-gradient(circle at 50% 50%,#000,transparent 70%);opacity:.13;animation:drift 22s ease-in-out infinite reverse}
-@keyframes drift{0%,100%{transform:translate3d(0,0,0) scale(1)}50%{transform:translate3d(-40px,30px,0) scale(1.08)}}
-.kicker{display:inline-flex;gap:10px;align-items:center;font-size:12px;letter-spacing:.16em;text-transform:uppercase;padding:10px 18px;border:1px solid rgba(11,11,13,.16);border-radius:100px;margin-bottom:40px;opacity:.8}
-.dot{width:6px;height:6px;border-radius:50%;background:var(--accent)}
-h1{font-size:clamp(58px,11.5vw,176px);line-height:.86;letter-spacing:-.055em;font-weight:600}
-h1 .light{opacity:.26}
-.hero .sub{margin-top:36px;display:flex;gap:56px;flex-wrap:wrap;align-items:flex-end}
-.hero p{font-size:clamp(17px,1.6vw,21px);line-height:1.55;max-width:460px;opacity:.7}
-.stat{font-size:clamp(38px,4vw,58px);font-weight:600;letter-spacing:-.04em;line-height:1}
-.stat small{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.45;margin-top:10px;font-weight:500}
-.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:48px}
-.btn{display:inline-block;padding:18px 34px;border-radius:100px;text-decoration:none;font-size:15px;font-weight:500;transition:transform .35s cubic-bezier(.2,.8,.2,1),background .3s,color .3s}
-.btn:hover{transform:translateY(-3px)}
-.btn-fill{background:var(--ink);color:var(--paper)}
-.btn-line{border:1px solid rgba(11,11,13,.24);color:var(--ink)}
-.btn-line:hover{background:var(--ink);color:var(--paper)}
-.marquee{border-top:1px solid rgba(11,11,13,.1);border-bottom:1px solid rgba(11,11,13,.1);padding:26px 0;overflow:hidden;white-space:nowrap}
-.marquee div{display:inline-block;animation:slide 34s linear infinite;font-size:clamp(20px,2.4vw,34px);letter-spacing:-.02em;opacity:.28}
-.marquee span{margin:0 34px}
-@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-section{padding:130px 0;border-top:1px solid rgba(11,11,13,.09)}
-h2{font-size:clamp(34px,4.6vw,68px);letter-spacing:-.04em;font-weight:600;line-height:1;margin-bottom:26px}
-.lead{font-size:clamp(17px,1.8vw,22px);line-height:1.55;max-width:640px;opacity:.66;margin-bottom:70px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
-.card{background:#fff;border-radius:24px;padding:38px;transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s}
-.card:hover{transform:translateY(-8px);box-shadow:0 24px 60px rgba(11,11,13,.08)}
-.card h3{font-size:19px;margin-bottom:12px;font-weight:600}
-.card p{font-size:15.5px;line-height:1.62;opacity:.64}
-.card .num{font-size:12px;letter-spacing:.14em;opacity:.35;margin-bottom:22px;display:block}
-.acc{border-top:1px solid rgba(11,11,13,.12)}
-.acc-item{border-bottom:1px solid rgba(11,11,13,.12)}
-.acc-head{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:34px 0;cursor:pointer;font-size:clamp(20px,2.4vw,32px);letter-spacing:-.02em;font-weight:500;transition:opacity .3s}
-.acc-head:hover{opacity:.6}
-.acc-head .plus{font-size:26px;opacity:.4;transition:transform .35s}
-.acc-item.open .plus{transform:rotate(45deg)}
-.acc-body{max-height:0;overflow:hidden;transition:max-height .45s cubic-bezier(.2,.8,.2,1)}
-.acc-body p{padding:0 0 34px;font-size:16px;line-height:1.65;opacity:.66;max-width:640px}
-.strip{display:flex;gap:20px;overflow-x:auto;padding-bottom:20px;scroll-snap-type:x mandatory}
-.strip::-webkit-scrollbar{height:4px}
-.strip::-webkit-scrollbar-thumb{background:rgba(11,11,13,.2)}
-.tile{flex:0 0 min(360px,80vw);height:440px;border-radius:22px;scroll-snap-align:start;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:28px;color:#fff}
-.tile span{font-size:13px;letter-spacing:.12em;text-transform:uppercase;opacity:.9}
-.tile.t1{background:linear-gradient(150deg,var(--accent),#1a1a1d)}
-.tile.t2{background:linear-gradient(30deg,#1a1a1d,var(--accent))}
-.tile.t3{background:linear-gradient(200deg,#2a2a2e,var(--accent) 140%)}
-.tile.t4{background:linear-gradient(120deg,var(--accent) 10%,#0b0b0d 120%)}
-.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:44px}
-.contact strong{display:block;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;opacity:.42;margin-bottom:12px;font-weight:500}
-.contact div{font-size:clamp(16px,1.5vw,19px);line-height:1.6}
-.contact a{color:var(--ink)}
-.big-tel{font-size:clamp(28px,3.6vw,52px);letter-spacing:-.03em;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(11,11,13,.25);display:inline-block;padding-bottom:6px}
-footer{padding:64px 0;border-top:1px solid rgba(11,11,13,.09);font-size:13px;opacity:.5}
-footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
-.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
+body{background:var(--paper);color:var(--ink);font-family:-apple-system,"Helvetica Neue",Inter,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.rail{position:fixed;left:0;top:0;bottom:0;width:78px;border-right:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:30px 0;z-index:20}
+.rail .mark{font-size:12px;font-weight:600;letter-spacing:.2em;writing-mode:vertical-rl;transform:rotate(180deg)}
+.rail nav{display:flex;flex-direction:column;gap:26px}
+.rail nav a{writing-mode:vertical-rl;transform:rotate(180deg);text-decoration:none;color:var(--ink);font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;opacity:.5;transition:opacity .3s}
+.rail nav a:hover{opacity:1}
+.main{margin-left:78px}
+.pad{padding:0 clamp(24px,5vw,88px)}
+header.top{display:flex;justify-content:space-between;align-items:baseline;padding:34px clamp(24px,5vw,88px);border-bottom:1px solid var(--line);font-size:11px;letter-spacing:.2em;text-transform:uppercase;opacity:.7}
+.hero{padding:clamp(60px,12vh,140px) 0 clamp(46px,8vh,90px)}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;align-items:end}
+h1{grid-column:1/9;font-size:clamp(64px,14vw,210px);line-height:.82;letter-spacing:-.06em;font-weight:600}
+.hero .meta{grid-column:9/13;display:grid;gap:22px;font-size:14px;line-height:1.5}
+.hero .meta span{display:block;font-size:10px;letter-spacing:.22em;text-transform:uppercase;opacity:.45;margin-bottom:6px}
+.hero .meta a{color:inherit;text-decoration:none}
+.rule{height:1px;background:var(--line);margin:0 clamp(24px,5vw,88px)}
+section{padding:clamp(70px,10vh,120px) 0}
+.label{font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;opacity:.45;margin-bottom:26px}
+h2{font-size:clamp(26px,3.4vw,44px);line-height:1.1;letter-spacing:-.03em;font-weight:500;max-width:22ch}
+.lede{font-size:clamp(17px,1.7vw,21px);line-height:1.6;max-width:54ch;margin-top:34px;opacity:.72}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);margin-top:70px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cols>div{background:var(--paper);padding:36px 28px 44px}
+.cols h3{font-size:15px;font-weight:600;margin-bottom:14px}
+.cols p{font-size:14.5px;line-height:1.65;opacity:.66}
+.cols .n{font-size:10px;letter-spacing:.2em;text-transform:uppercase;opacity:.35;display:block;margin-bottom:26px}
+.rows{border-top:1px solid var(--line);margin-top:64px}
+.row{display:grid;grid-template-columns:110px 1fr auto;gap:24px;align-items:center;padding:30px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink);transition:padding-left .35s}
+.row:hover{padding-left:14px}
+.row span{font-size:10px;letter-spacing:.2em;text-transform:uppercase;opacity:.4}
+.row strong{font-size:clamp(17px,1.9vw,23px);font-weight:500;letter-spacing:-.02em}
+.row em{font-style:normal;font-size:13px;opacity:.5}
+.cta{display:flex;gap:16px;flex-wrap:wrap;margin-top:52px}
+.btn{display:inline-flex;align-items:center;padding:19px 34px;border:1px solid var(--ink);text-decoration:none;color:var(--ink);font-size:14px;transition:background .3s,color .3s}
+.btn:hover{background:var(--ink);color:var(--paper)}
+.btn.fill{background:var(--ink);color:var(--paper)}
+.btn.fill:hover{background:var(--accent);border-color:var(--accent)}
+.contact{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border-top:1px solid var(--line)}
+.contact div{background:var(--paper);padding:34px 26px}
+.contact span{display:block;font-size:10px;letter-spacing:.2em;text-transform:uppercase;opacity:.45;margin-bottom:12px}
+.contact p,.contact a{font-size:15.5px;line-height:1.55;color:var(--ink);text-decoration:none}
+footer{padding:44px clamp(24px,5vw,88px);border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;opacity:.45}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity 1s ease,transform 1s cubic-bezier(.2,.8,.2,1)}
 .reveal.in{opacity:1;transform:none}
-@media(max-width:760px){nav{display:none}section{padding:90px 0}h1{font-size:clamp(46px,13vw,80px)}}</style></head><body><div class="progress" id="progress"></div><div class="cursor" id="cursor"></div><header><div class="wrap"><div class="brand">Pénates</div><nav><a href="#maison">La maison</a><a href="#prestations">Prestations</a><a href="#galerie">Galerie</a><a href="#contact">Contact</a></nav></div></header><div class="hero"><div class="orb a"></div><div class="orb b"></div><div class="wrap"><div class="kicker"><span class="dot"></span>Restaurant méditerranéen · Paris</div><h1>Pénates<br><span class="light">Paris</span></h1><div class="sub"><p>226 Bd Voltaire, 75011 Paris. Une adresse tenue par ses propriétaires, notée 4,7 sur 5 par 3747 clients.</p><div class="stat">4,7<small>sur 3747 avis</small></div></div><div class="actions"><a class="btn btn-fill" href="tel:+33769951539">Appeler maintenant</a><a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&query=P%C3%A9nates%20226%20Bd%20Voltaire%2C%2075011%20Paris" target="_blank" rel="noopener">Voir l'itinéraire</a></div></div></div><div class="marquee"><div><span>Pénates</span><span>·</span><span>Restaurant méditerranéen</span><span>·</span><span>Paris</span><span>·</span><span>Pénates</span><span>·</span><span>Restaurant méditerranéen</span><span>·</span><span>Paris</span><span>·</span></div></div><section id="maison"><div class="wrap reveal"><h2>La maison</h2><p class="lead">Un lieu de quartier, une équipe stable, et une réputation qui s'est faite par le bouche à oreille plutôt que par la publicité.</p><div class="grid"><div class="card"><span class="num">01</span><h3>Le lieu</h3><p>226 Bd Voltaire, 75011 Paris. Une adresse facile d'accès, ouverte sur la rue.</p></div><div class="card"><span class="num">02</span><h3>L'accueil</h3><p>On prend le temps de comprendre ce que vous voulez avant de commencer, sans discours commercial.</p></div><div class="card"><span class="num">03</span><h3>La confiance</h3><p>3747 avis Google, 4,7 sur 5. Le meilleur argument reste le bouche à oreille.</p></div></div></div></section><section id="prestations"><div class="wrap reveal"><h2>Prestations</h2><p class="lead">Cliquez sur une ligne pour l'ouvrir.</p><div class="acc"><div class="acc-item"><div class="acc-head">Sur rendez-vous<span class="plus">+</span></div><div class="acc-body"><p>Appelez directement au +33 7 69 95 15 39, nous trouvons le créneau qui vous convient dans la semaine.</p></div></div><div class="acc-item"><div class="acc-head">Sans rendez-vous<span class="plus">+</span></div><div class="acc-body"><p>Selon l'affluence, nous accueillons aussi en passage. Le matin est souvent le moment le plus calme.</p></div></div><div class="acc-item"><div class="acc-head">Conseil et diagnostic<span class="plus">+</span></div><div class="acc-body"><p>Un temps d'échange avant chaque prestation, pour choisir la formule juste plutôt que la plus chère.</p></div></div><div class="acc-item"><div class="acc-head">Cartes et fidélité<span class="plus">+</span></div><div class="acc-body"><p>Cartes bancaires acceptées. Demandez en boutique les formules pour les habitués.</p></div></div></div></div></section><section id="galerie"><div class="wrap reveal"><h2>Galerie</h2><p class="lead">Faites défiler horizontalement. Ces blocs seront remplacés par vos propres photos.</p><div class="strip"><div class="tile t1"><span>Vos photos</span></div><div class="tile t2"><span>La salle</span></div><div class="tile t3"><span>Le détail</span></div><div class="tile t4"><span>L'équipe</span></div></div></div></section><section id="contact"><div class="wrap reveal"><h2>Contact</h2><div class="contact"><div><strong>Adresse</strong>226 Bd Voltaire, 75011 Paris</div><div><strong>Téléphone</strong><a class="big-tel" href="tel:+33769951539">+33 7 69 95 15 39</a></div><div><strong>Horaires</strong>Du mardi au samedi<br>9 h 30 – 19 h 30</div><div><strong>Avis</strong>4,7 sur 5 · 3747 avis Google</div></div></div></section><footer><div class="wrap"><span>Pénates · Paris</span><span>Maquette préparée par Alfred Gibeau-Ahoussinou — Maquette non contractuelle</span></div></footer><script>const p=document.getElementById("progress");
-addEventListener("scroll",function(){var h=document.documentElement;p.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%"},{passive:true});
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
-document.querySelectorAll(".reveal").forEach(function(el){io.observe(el)});
-document.querySelectorAll(".acc-head").forEach(function(h){h.addEventListener("click",function(){var it=h.parentElement,open=it.classList.contains("open");document.querySelectorAll(".acc-item").forEach(function(i){i.classList.remove("open");i.querySelector(".acc-body").style.maxHeight=null});if(!open){it.classList.add("open");var b=it.querySelector(".acc-body");b.style.maxHeight=b.scrollHeight+"px"}})});
-var c=document.getElementById("cursor"),cx=0,cy=0,tx=0,ty=0;
-addEventListener("mousemove",function(e){tx=e.clientX;ty=e.clientY});
-(function loop(){cx+=(tx-cx)*.18;cy+=(ty-cy)*.18;c.style.left=cx+"px";c.style.top=cy+"px";requestAnimationFrame(loop)})();
-document.querySelectorAll("a,.acc-head,.card").forEach(function(el){el.addEventListener("mouseenter",function(){c.classList.add("grow")});el.addEventListener("mouseleave",function(){c.classList.remove("grow")})});
-document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(ev){ev.preventDefault();var t=document.querySelector(a.getAttribute("href"));if(t)t.scrollIntoView({behavior:"smooth"})})});
-var strip=document.querySelector(".strip");if(strip){strip.addEventListener("wheel",function(e){if(Math.abs(e.deltaY)>Math.abs(e.deltaX)){strip.scrollLeft+=e.deltaY;e.preventDefault()}},{passive:false})}</script></body></html>
+@media(max-width:900px){.rail{display:none}.main{margin-left:0}.grid{grid-template-columns:1fr}h1{grid-column:1/-1}.hero .meta{grid-column:1/-1;grid-template-columns:1fr 1fr}.cols,.contact{grid-template-columns:1fr}.row{grid-template-columns:1fr;gap:8px}}</style></head><body><aside class="rail"><div class="mark">PÉNATES</div><nav><a href="#table">La table</a><a href="#maison">La maison</a><a href="#venir">Venir</a></nav><div class="mark">PARIS 11</div></aside>
+<div class="main">
+<header class="top"><span>Cuisine méditerranéenne</span><span>Paris 11e</span></header>
+<section class="hero pad"><div class="grid"><h1>Pénates</h1>
+<div class="meta"><div><span>Adresse</span>226 boulevard Voltaire, 75011 Paris</div><div><span>Téléphone</span><a href="tel:+33769951539">+33 7 69 95 15 39</a></div><div><span>Avis Google</span>4,7 sur 5 · 3 747 avis</div></div>
+</div></section><div class="rule"></div>
+<section id="table" class="pad reveal"><div class="label">01 — La table</div><h2>Une adresse de quartier, tenue par les mêmes visages depuis des années.</h2>
+<p class="lede">Cuisine méditerranéenne, produits choisis au marché, et une salle qui ne désemplit pas. Les réservations se font par téléphone.</p>
+<div class="cols"><div><span class="n">Sur place</span><h3>La salle</h3><p>Une trentaine de couverts, service continu le midi, deux services le soir.</p></div>
+<div><span class="n">À emporter</span><h3>Commande directe</h3><p>Appelez avant de passer, votre commande est prête à l'heure dite.</p></div>
+<div><span class="n">Groupes</span><h3>Tables réunies</h3><p>Pour les repas de famille et les groupes, prévenez-nous un jour ou deux avant.</p></div></div></section>
+<section id="maison" class="pad reveal"><div class="label">02 — La maison</div><h2>Ce qui revient le plus souvent dans les avis, c'est la constance.</h2>
+<div class="rows"><a class="row" href="#venir"><span>Cuisine</span><strong>Méditerranéenne, de saison</strong><em>selon le marché</em></a>
+<a class="row" href="#venir"><span>Service</span><strong>Midi et soir</strong><em>à confirmer</em></a>
+<a class="row" href="#venir"><span>Réservation</span><strong>Par téléphone</strong><em>conseillée le week-end</em></a>
+<a class="row" href="#venir"><span>Avis</span><strong>4,7 sur 5</strong><em>3 747 avis Google</em></a></div>
+<div class="cta"><a class="btn fill" href="tel:+33769951539">Appeler le +33 7 69 95 15 39</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=P%C3%A9nates%20226%20boulevard%20Voltaire%2C%2075011%20Paris" target="_blank" rel="noopener">Voir sur la carte</a></div></section>
+<div class="rule"></div>
+<section id="venir" class="pad reveal"><div class="label">03 — Venir</div><h2>Boulevard Voltaire, à deux pas du métro.</h2>
+<div class="contact" style="margin-top:56px"><div><span>Adresse</span><p>226 boulevard Voltaire, 75011 Paris</p></div>
+<div><span>Téléphone</span><p><a href="tel:+33769951539">+33 7 69 95 15 39</a></p></div>
+<div><span>Itinéraire</span><p><a href="https://www.google.com/maps/search/?api=1&query=P%C3%A9nates%20226%20boulevard%20Voltaire%2C%2075011%20Paris" target="_blank" rel="noopener">Ouvrir dans Maps</a></p></div>
+<div><span>Horaires</span><p>À confirmer avec l'établissement</p></div></div></section>
+<footer><span>Pénates · Paris 11e</span><span>Maquette préparée par Alfred Gibeau-Ahoussinou — non contractuelle</span></footer>
+</div><script>var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.1});document.querySelectorAll(".reveal").forEach(function(el){io.observe(el)});document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(ev){ev.preventDefault();var t=document.querySelector(a.getAttribute("href"));if(t)t.scrollIntoView({behavior:"smooth"})})});</script></body></html>
