@@ -33,7 +33,7 @@ var cx=W*(wide?(.68+prog*.18):.5),cy=H*(wide?(.46+prog*.12):.34),sc=Math.min(W,H
 var spin=prog*2.2;var ry=rot+spin+mx*.6,rx=-.42+my*.35+prog*.5,cy1=Math.cos(ry),sy1=Math.sin(ry),cx1=Math.cos(rx),sx1=Math.sin(rx),pr=[];
 for(i=0;i<pts.length;i++){var p=pts[i],X=p[0],Y=p[1],Z=p[2],x1=X*cy1-Z*sy1,z1=X*sy1+Z*cy1,y1=Y*cx1-z1*sx1,z2=Y*sx1+z1*cx1,k=1200/(1200+z2*sc*1.6);pr.push([cx+x1*sc*k,cy+y1*sc*k,z2]);}
 var fade=1-prog*.35;
-for(i=0;i<edges.length;i++){var a=pr[edges[i][0]],d=pr[edges[i][1]],dp=(a[2]+d[2])/2;var al=Math.max(.03,Math.min(.6,(1.25-dp)*.4))*fade;
+for(i=0;i<edges.length;i++){var a=pr[edges[i][0]],d=pr[edges[i][1]],dp=(a[2]+d[2])/2;var al=Math.max(.03,Math.min(.6,(1.32-dp)*.62))*fade;
 x.strokeStyle="rgba("+rgb[0]+","+rgb[1]+","+rgb[2]+","+al.toFixed(3)+")";x.lineWidth=(dp<-.1?1.3:.65)*DPR;x.beginPath();x.moveTo(a[0],a[1]);x.lineTo(d[0],d[1]);x.stroke();}
 var g=x.createRadialGradient(cx,cy,0,cx,cy,sc*1.6);g.addColorStop(0,"rgba("+rgb[0]+","+rgb[1]+","+rgb[2]+","+(.14*fade).toFixed(3)+")");g.addColorStop(1,"rgba("+rgb[0]+","+rgb[1]+","+rgb[2]+",0)");
 x.fillStyle=g;x.beginPath();x.arc(cx,cy,sc*1.6,0,6.2832);x.fill();}requestAnimationFrame(frame);
